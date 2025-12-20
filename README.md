@@ -1,13 +1,13 @@
 Full Stack Web Application on AWS
 
-This repository contains a full-stack web application deployed using AWS cloud services.
+  This repository contains a full-stack web application deployed using AWS cloud services.
 The project demonstrates how to build a scalable, cost-effective, and serverless backend architecture while hosting the frontend on a virtual server.
 
 FULL STACK WEB
 
 📌 Project Overview
 
-The application allows users to store and retrieve student data through a web interface.
+  The application allows users to store and retrieve student data through a web interface.
 It follows a modern cloud-native approach using AWS-managed services.
 
 ##Key Features
