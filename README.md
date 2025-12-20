@@ -84,13 +84,15 @@ It follows a modern cloud-native approach using AWS-managed services.
 - Allow inbound ports 80 and 443
 
 Install Nginx:
-sudo apt update
-sudo apt install nginx -y
-sudo systemctl start nginx
-
+  ```
+  sudo apt update
+  sudo apt install nginx -y
+  sudo systemctl start nginx
+  ```
 Deploy frontend files to:
+```
 /var/www/html
-
+```
 Update scripts.js with API Gateway Invoke URL.
 
 ---
